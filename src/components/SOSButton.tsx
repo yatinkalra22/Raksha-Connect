@@ -20,7 +20,7 @@ export default function SOSButton({ onActivate }: Props) {
   return (
     <button
       ref={btnRef}
-      className="fixed bottom-6 right-6 z-50 rounded-full bg-red-600 px-5 py-4 text-white shadow-lg hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-red-400 focus:ring-offset-2"
+      className="fixed bottom-6 right-6 z-50 rounded-full bg-accent text-text-dark px-5 py-4 shadow-lg hover:bg-accent-dark focus:outline-none focus:ring-2 focus:ring-accent-light focus:ring-offset-2"
       aria-label="Trigger SOS emergency action"
       onClick={() => onActivate?.()}
     >

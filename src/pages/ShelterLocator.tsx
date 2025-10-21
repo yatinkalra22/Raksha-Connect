@@ -12,7 +12,7 @@ export default function ShelterLocator() {
     <main className="mx-auto max-w-7xl px-4">
       <h2 className="mt-6 text-2xl font-semibold">Shelter Locator</h2>
 
-      <form className="mt-4 grid gap-4 rounded-lg border border-gray-200 dark:border-gray-800 p-4" aria-label="Shelter filters">
+  <form className="mt-4 grid gap-4 rounded-lg border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark p-4" aria-label="Shelter filters">
         <label className="flex items-center gap-2">
           <input type="checkbox" className="h-4 w-4" checked={filters.petFriendly} onChange={(e)=>setFilters(f=>({...f, petFriendly:e.target.checked}))} />
           <span>Pet-friendly</span>
@@ -23,7 +23,7 @@ export default function ShelterLocator() {
         </label>
         <label className="flex items-center gap-2">
           <span>Capacity:</span>
-          <select className="rounded border border-gray-300 bg-white p-1 dark:bg-gray-900" value={filters.capacity} onChange={(e)=>setFilters(f=>({...f, capacity:e.target.value as Filters['capacity']}))}>
+          <select className="rounded border border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark p-1" value={filters.capacity} onChange={(e)=>setFilters(f=>({...f, capacity:e.target.value as Filters['capacity']}))}>
             <option value="any">Any</option>
             <option value="low">Low</option>
             <option value="medium">Medium</option>
@@ -32,9 +32,9 @@ export default function ShelterLocator() {
         </label>
       </form>
 
-      <section className="mt-4 rounded-lg border border-gray-200 dark:border-gray-800 p-4">
+  <section className="mt-4 rounded-lg border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark p-4">
         <h3 className="text-lg font-semibold">Results</h3>
-        <p className="text-gray-700 dark:text-gray-300">No results yet. Connect APIs later.</p>
+  <p className="text-text-light dark:text-text-dark">No results yet. Connect APIs later.</p>
       </section>
     </main>
   )

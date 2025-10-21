@@ -1,1 +1,38 @@
 @import "tailwindcss";
+
+/* Light theme variables */
+
+.dark {
+	background: rgb(18,18,20);
+	--color-primary: 59 130 246; /* blue-500 */
+	--color-primary-light: 147 197 253; /* blue-300 */
+	--color-primary-dark: 29 78 216; /* blue-700 */
+	--color-accent: 251 113 133; /* rose-400 */
+	--color-accent-light: 254 205 211; /* rose-200 */
+	--color-accent-dark: 190 18 60; /* rose-800 */
+	--color-bg-light: 18 18 20; /* true dark */
+	--color-bg-dark: 18 18 20; /* true dark */
+	--color-surface-light: 39 39 42; /* zinc-800 */
+	--color-surface-dark: 63 63 70; /* zinc-700 */
+	--color-text-light: 241 245 249; /* slate-100 */
+	--color-text-dark: 255 255 255; /* white, for high contrast */
+	--color-border-light: 63 63 70; /* zinc-700 */
+	--color-border-dark: 229 231 235; /* zinc-200 */
+}
+/* Dark theme overrides */
+.dark {
+	--color-primary: 59 130 246; /* blue-500 */
+	--color-primary-light: 147 197 253; /* blue-300 */
+	--color-primary-dark: 29 78 216; /* blue-700 */
+	--color-accent: 251 113 133; /* rose-400 */
+	--color-accent-light: 254 205 211; /* rose-200 */
+	--color-accent-dark: 190 18 60; /* rose-800 */
+	--color-bg-light: 24 24 27; /* zinc-900 */
+	--color-bg-dark: 18 18 20; /* true dark */
+	--color-surface-light: 39 39 42; /* zinc-800 */
+	--color-surface-dark: 63 63 70; /* zinc-700 */
+	--color-text-light: 241 245 249; /* slate-100 */
+	--color-text-dark: 241 245 249; /* slate-100 */
+	--color-border-light: 63 63 70; /* zinc-700 */
+	--color-border-dark: 229 231 235; /* zinc-200 */
+}
